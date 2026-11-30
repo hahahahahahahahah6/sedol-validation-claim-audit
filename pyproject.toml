@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sedol-validation-claim-audit"
+version = "0.1.0"
+description = "Audit documented software package identifier claims against Python source"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+
+[project.scripts]
+sedol-validation-claim-audit = "sedol_validation_claim_audit.audit:main"
+
+[tool.setuptools.packages.find]
+include = ["sedol_validation_claim_audit*"]
